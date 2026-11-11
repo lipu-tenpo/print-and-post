@@ -1,17 +1,17 @@
 with alifeee:
-envelopes: 121
-labels: 76
+envelopes: 65
+labels: 72
 nanpa-lawa: 1
 nanpa-len: 3
 nanpa-loje: 1
 nanpa-pakala: 40
-nanpa-pimeja: 70
+nanpa-pimeja: 82
 nanpa-poki: 8
 nanpa-sitelen-nasa: 8
 nanpa-suwi: 8
-stamps-1st: 8
-stamps-2nd: 6
-stamps-international: 50
+stamps-1st: 2
+stamps-2nd: 4
+stamps-international: 4
 stickers: 3
 
 
